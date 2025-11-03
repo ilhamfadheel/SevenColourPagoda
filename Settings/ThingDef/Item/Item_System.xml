@@ -1,0 +1,520 @@
+<ThingDefs><List>
+<!-- General items-->
+<!--Reiki Water, should be the same one Farming Fa Uses, for convenience-->	
+	<ThingDef Type="Item" Name="Item_LingQiShuiYC" Parent="DrugBase">
+		<ThingName>Reiki Water</ThingName>
+		<TexPath>res\Sprs\object\object_AbucketOfWater</TexPath>	
+		<Desc>Water, left to steep with crushed spiritstones, to activate the qi contained within it. Drinking it will restore spent Qi </Desc>
+		<Rate>6</Rate>
+		<Beauty>6</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Drug">
+			<FabaoSuffix>水</FabaoSuffix>
+			<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<CostMultiplier>1</CostMultiplier>
+			</BeMaterial>
+			<PhysicalLables>
+				<li>Liquid</li>
+			</PhysicalLables>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+					<CostItems>
+						<Item name = "Item_Water" count = "1"/>
+						<Item name = "Item_LingStone" count = "10"/>
+					</CostItems>
+			</BeMade>
+			<Elixir>
+				<Ling>5000</Ling>
+				<Modifier>Dan_LingQiShuiYC</Modifier>
+			</Elixir>		
+			<Food>
+				<EatDirectable>1</EatDirectable>
+				<Water>50</Water>
+			</Food>
+			<Rot>
+				<RotSpeed>0.005</RotSpeed>
+				<DaysToRotStart>0</DaysToRotStart>
+				<TempMin>0</TempMin>
+				<LingMax>0</LingMax>
+			</Rot>
+		</Item>
+		<Light>
+			<Value>30</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>2</Radius>
+			<Color>358BA7FF</Color>
+		</Light>
+	</ThingDef>
+<!--Immortal Stone: Currency Grade above Spirit Crystals-->
+	<ThingDef Type="Item" Name="Item_ImmortalLingStone" Parent="RockBase">
+		<TexPath>Spr\Object\Items\ImmortalStone1.png</TexPath>
+		<ThingName>Immortal Stone</ThingName>	
+		<Desc>The basic currency of many immortal realms. \n[size=10][color=#D06508]They do find their way to lower realms occasionally...[/color][/size]</Desc>
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="LingStone">
+			<Prices>
+				<TalkType>2</TalkType>
+				<BaseCount>500</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="12000"/>
+					<SalePrice Value="8000" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="12000" />
+					<SalePrice Value="8000" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1" />
+					<SalePrice Value="1" />
+				</li>
+			</Prices>
+			<PhysicalLables>
+				<li>Heavy1</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<BeMaterial>
+					<NamePrefix>Immortal</NamePrefix>
+					<CostMultiplier>1</CostMultiplier>
+					
+					<RateWhenBeMain>12</RateWhenBeMain>
+					<WorkSpeedCoefficientWhenBeMain>3</WorkSpeedCoefficientWhenBeMain>
+				
+					<BeautyWhenBeMain>12</BeautyWhenBeMain>
+					<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+			</BeMaterial>
+			<Elixir>
+				<Ling>1000000</Ling>
+				<Modifier>Dan_ImmortalLingStone</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+					<CostItems>
+						<Item name = "Item_LingCrystal" count = "100"/>
+					</CostItems>
+			</BeMade>
+		</Item>
+		<Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>         
+			<Radius>1</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+		</Element>
+		
+		<Light>
+			<Value>90</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>2</Radius>
+			<Color>358BA7FF</Color>
+		</Light>
+	</ThingDef>
+<!--Immortal Stone: Currency Grade above Spirit Crystals-->
+	<ThingDef Type="Item" Name="Item_ImmortalLingCrystal" Parent="RockBase">
+		<TexPath>Spr\Object\Items\ImmortalCrystal1.png</TexPath>
+		<ThingName>Immortal Crystal</ThingName>	
+		<Desc>An Immortal Crystal, premier currency of the monolithic existances of the Immortal Realms. While you might be able to refine Immortal Stones with the right equipment, there is no way you could possible make one of these in a lower realm \n[size=10][color=#D06508]Whenever these crystals appear in the lower realms, and word gets out, trouble. always. follows. [/color][/size] </Desc>
+		<Rate>13</Rate>
+		<Beauty>20</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="LingStone">
+			<PhysicalLables>
+				<li>Heavy1</li>
+				<li>Hard1</li>
+				<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<BeMaterial>
+					<NamePrefix>Great Immortal</NamePrefix>
+					<CostMultiplier>5</CostMultiplier>
+					
+					<RateWhenBeMain>13</RateWhenBeMain>
+					<WorkSpeedCoefficientWhenBeMain>3</WorkSpeedCoefficientWhenBeMain>
+				
+					<BeautyWhenBeMain>20</BeautyWhenBeMain>
+					<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+			</BeMaterial>
+			<Elixir>
+				<Ling>50000000</Ling>
+				<Modifier>Dan_ImmortalLingCrystal</Modifier>
+			</Elixir>
+		</Item>
+		<Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>         
+			<Radius>1</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+		</Element>
+		
+		<Light>
+			<Value>90</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>2</Radius>
+			<Color>358BA7FF</Color>
+		</Light>
+	</ThingDef>
+<!-- Qi Condensing Crystal, Basic building item for QI gathering stuff-->
+	<ThingDef Type="Item" Name="Item_QiConCrystal" Parent="DrugBase">
+		<ThingName>Qi Condensing Crystal</ThingName>
+		<TexPath>Spr\Object\Items\QiCondenseStone.png</TexPath>	
+		<Desc>A Spirit Crystal that has been specially purified. \n[size=10][color=#D06508] They make excellent array cores.[/color][/size]</Desc>
+		<Rate>8</Rate>
+		<Beauty>16</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<Item Lable="LingStone">
+			<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<CostMultiplier>1</CostMultiplier>
+			</BeMaterial>
+			<PhysicalLables>
+				<li>Heavy1</li>
+				<li>Hard1</li>
+			</PhysicalLables>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+					<CostItems>
+						<Item name = "Rith_5EleCatalyst" count = "1"/>
+						<Item name = "Item_LingCrystal" count = "1"/>
+					</CostItems>
+			</BeMade>
+			<Elixir>
+				<Ling>1000</Ling>
+				<Modifier>Rith_LingStone</Modifier>
+			</Elixir>		
+		</Item>
+		 <Ling>
+		<AddionLing>45</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+		</Ling>
+		<Light>
+			<Value>30</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>2</Radius>
+			<Color>358BA7FF</Color>
+		</Light>
+	</ThingDef>
+<!--QiCondensed Ink - Special Ink used in making powerful scrolls-->
+	<ThingDef Type="Item" Name="Item_QiEnrichInk" Parent="DrugBase">
+		<ThingName>Qi-Enriched Ink</ThingName>
+		<TexPath>Spr\Object\Items\SpecialInk.png</TexPath>	
+		<Desc>Qi Enriched Ink: Specially refined Ink Made using the Myriad Souls Cauldron. \n[size=10][color=#D06508]Used in making divination scrolls...[/color][/size]</Desc>
+		<MaxHitPoints>500</MaxHitPoints>
+		<MaxStack>9999</MaxStack>
+		<Rate>6</Rate>
+		<Beauty>6</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Spell">
+		<PhysicalLables>
+			<li>Liquid</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<CostItems>
+				<Item name = "Rith_5EleCatalyst" count = "1"/>
+				<Item name = "Item_LingQiShuiYC" count = "1"/>
+				<Item name = "Item_LingCrystal" count = "1"/>
+			</CostItems>
+			</BeMade>		
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>12</Value>         
+			<Radius>1</Radius>
+			<Failing>0.7</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+	</ThingDef>
+<!--Parasol Seedling: Item that functions as the base to make the Parasol Tree Wood wonder-->
+	<ThingDef Type="Item" Name="Item_ParasolTreeSeedling" Parent="MaterialBase">
+		<TexPath>Spr\Object\Items\ParasolTreeSeedling.png</TexPath>
+		<ThingName>Parasol Seedling</ThingName>	
+		<Desc>A Potted Seedling of a Parasol Tree, grown from a Life Embryo nested in Parasol Wood</Desc>
+		<MaxStack>1</MaxStack>
+		<Rate>9</Rate>
+		<Beauty>20</Beauty>
+		<ElementKind>Mu</ElementKind>
+			<Item>
+				<NotFengshuiItem>0</NotFengshuiItem>
+				<PhysicalLables>
+					<li>Light1</li>
+					<li>Hard1</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>50</WorkToMake>
+						<CostItems>
+							<Item name = "Item_LifeWoodEmbryo" count = "1"/>
+							<Item name = "Item_ParasolWood" count = "4"/>
+							<Item name = "Item_MonsterBlood" count = "4"/>
+							<Item name = "Item_OriginShard" count = "4"/>
+						</CostItems>
+					</BeMade>			
+			</Item>
+		<Ling>
+			<AddionLing>75</AddionLing>
+			<AddionRadius>4</AddionRadius>
+			<AddionFailing>0.8</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0.03</Attenuation>
+			<Absorption>0.4</Absorption>
+			<Accommodate>18</Accommodate>
+		</Ling>
+		<Element>
+		<Kind>Mu</Kind>
+		<Value>9</Value>         
+		<Radius>2</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+		</Element>
+	</ThingDef>
+<!--JadeHeaven Plant: Item that functions as the base to make the Earthcore Tree wonder-->
+	<ThingDef Type="Item" Name="Item_JadeHeavenSeedling" Parent="MaterialBase">
+		<TexPath>Spr\Object\Items\JadeHeavenSeedling.png</TexPath>
+		<ThingName>Jade Heaven Seedling</ThingName>	
+		<Desc>A Potted Seedling of a Jade Heaven Plant, grown from a Life Embryo nested in Earthmother Juice</Desc>
+		<MaxStack>1</MaxStack>
+		<Rate>9</Rate>
+		<Beauty>20</Beauty>
+		<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotFengshuiItem>0</NotFengshuiItem>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>Light1</li>
+					<li>Hard1</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>50</WorkToMake>
+						<CostItems>
+							<Item name = "Item_LifeWoodEmbryo" count = "1"/>
+							<Item name = "Item_EarthEssence" count = "4"/>
+							<Item name = "Item_MonsterBlood" count = "4"/>
+							<Item name = "Item_FireSpark" count = "4"/>
+						</CostItems>
+					</BeMade>			
+			</Item>
+		<Ling>
+			<AddionLing>75</AddionLing>
+			<AddionRadius>4</AddionRadius>
+			<AddionFailing>0.8</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0.03</Attenuation>
+			<Absorption>0.4</Absorption>
+			<Accommodate>18</Accommodate>
+		</Ling>
+		<Element>
+		<Kind>Tu</Kind>
+		<Value>9</Value>         
+		<Radius>2</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+		</Element>
+	</ThingDef>	
+<!--Normal Blood-->
+	<ThingDef Type="Item" Name="Item_NormalBlood" Parent="DrugBase">
+		<ThingName>Normal Blood</ThingName>
+		<TexPath>Spr\Object\Items\NormalBlood.png</TexPath>	
+		<Desc>A large container of Normal Animal Blood, you can drink it as is, but its not plesant...</Desc>
+		<MaxHitPoints>500</MaxHitPoints>
+		<MaxStack>9999</MaxStack>
+		<Rate>3</Rate>
+		<Beauty>2</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Drug">
+			<PhysicalLables>
+				<li>Liquid</li>
+			</PhysicalLables>
+			<Food>
+				<EatDirectable>0</EatDirectable>
+				<Nutrition>30</Nutrition>
+				<Water>30</Water>
+				<Poisonousness>0</Poisonousness>
+				<FunAddion>-5</FunAddion>
+			</Food>	
+			<BeMade>
+					<WorkToMake>150</WorkToMake>
+					<StuffCategories>
+						<Stuff name = "Meat"/>
+					</StuffCategories>
+					<CostStuffCount>5</CostStuffCount>
+					<CostItems>
+						<Item name = "Item_Water" count = "5"/>
+					</CostItems>
+			</BeMade>	
+
+		</Item>
+	</ThingDef>
+<!--Qi Enriched Blood, byproduct of refined blood crystal from Blood cauldron-->
+	<ThingDef Type="Item" Name="Item_QiEnrichBlood" Parent="DrugBase">
+		<ThingName>Qi Enriched Blood</ThingName>
+		<TexPath>Spr\Object\Items\SpecialBlood.png</TexPath>	
+		<Desc>Qi Enriched Blood: synthetically enriched within the Blood Cauldron and twice refined, it Oozes Qi into the ambient environment</Desc>
+		<MaxHitPoints>500</MaxHitPoints>
+		<MaxStack>9999</MaxStack>
+		<Rate>6</Rate>
+		<Beauty>6</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Drug">
+			<PhysicalLables>
+				<li>Liquid</li>
+			</PhysicalLables>
+			<Food>
+				<EatDirectable>0</EatDirectable>
+				<Nutrition>60</Nutrition>
+				<Water>60</Water>
+				<Poisonousness>0</Poisonousness>
+				<FunAddion>0</FunAddion>
+			</Food>	
+			<BeMade>
+					<WorkToMake>150</WorkToMake>
+					<CostItems>
+						<Item name = "Item_NormalBlood" count = "1"/>
+						<Item name = "Item_LingQiShuiYC" count = "1"/>
+					</CostItems>
+			</BeMade>
+		</Item>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>12</Value>         
+			<Radius>1</Radius>
+			<Failing>0.7</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+		<Ling>
+			<AddionLing>25</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0.1</Attenuation>
+			<Absorption>0.8</Absorption>
+			<Accommodate>4</Accommodate>
+		</Ling>
+	</ThingDef>
+<!--Blood crystal refuse, base material from blood cauldron-->
+	<ThingDef Type="Item" Name="Item_BloodCrystalRefuse" Parent="MaterialBase">
+		<ThingName>Bloodcrystal Refuse</ThingName>
+		<TexPath>Spr\Object\Items\BloodCrystalRefuse.png</TexPath>	
+		<Desc>A batch of refuse from breaking open blood crystals or refining garbage and blood in the Blood Cauldron...\n[size=10][color=#D06508]It really is disgusting, but appears to be Fire Attributed and might have a use.[/color][/size]</Desc>
+		<MaxHitPoints>500</MaxHitPoints>
+		<MaxStack>9999</MaxStack>
+		<Rate>1</Rate>
+		<Beauty>1</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Other">
+			<PhysicalLables>
+				<li>Rough2</li>
+				<li>LowDensity2</li>
+			</PhysicalLables>
+			<BeMade>
+					<WorkToMake>150</WorkToMake>
+					<CostItems>
+						<Item name = "Item_Garbage" count = "4"/>
+						<Item name = "Item_LingQiShuiYC" count = "1"/>
+						<Item name = "Item_NormalBlood" count = "5"/>
+					</CostItems>
+			</BeMade>			
+		</Item>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>1</Value>         
+			<Radius>1</Radius>
+			<Failing>0.7</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+		<Ling>
+			<AddionLing>5</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0.1</Attenuation>
+			<Absorption>0.8</Absorption>
+			<Accommodate>4</Accommodate>
+		</Ling>
+	</ThingDef>
+<!--Blank Jade Slip: Staple of the Immortal Realms, capable of holding ALOT of information-->
+	<ThingDef Type="Item" Name="Item_ImmortalJadeSlip_Blank" Parent="MaterialBase">
+		<ThingName>Immortal Jade Slip</ThingName>
+		<TexPath>Spr\Object\Items\Item_JadeSlip4Blank.png</TexPath>	
+		<Desc>Specially refined piece of Spiritual Jade, used as a standard container to hold information. \n[size=10][color=#D06508]exceptionally rare in the lower realms, Immortal Jade Slips are used to hold laws, formations, recipies and other high density knowledge...[/color][/size]</Desc>
+		<MaxHitPoints>1200</MaxHitPoints>
+		<MaxStack>1</MaxStack>
+		<Rate>10</Rate>
+		<Beauty>110</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="LingStone">
+			<PhysicalLables>
+			<li>Smooth2</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+			</PhysicalLables>
+			<BeMade>
+					<WorkToMake>300</WorkToMake>
+					<CostItems>
+						<Item name = "Item_ImmortalLingStone" count = "1"/>
+						<Item name = "Item_ExtremeJade" count = "1"/>
+						<Item name = "Item_ShiftingVoidCrystal" count = "1"/>
+					</CostItems>
+			</BeMade>			
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>1</Value>         
+			<Radius>1</Radius>
+			<Failing>0.7</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+		<Ling>
+			<AddionLing>5</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0.1</Attenuation>
+			<Absorption>0.8</Absorption>
+			<Accommodate>4</Accommodate>
+		</Ling>
+	</ThingDef>
+
+<!--Add more here-->
+
+</List></ThingDefs>

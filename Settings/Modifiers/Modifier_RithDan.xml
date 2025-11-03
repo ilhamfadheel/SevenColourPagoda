@@ -1,0 +1,205 @@
+<ModifierDefs><List>
+
+    <Modifier Name="Rith_QiAt1" Type="Normal">
+		<DisplayName>Meridian Forming Dan</DisplayName>
+		<Desc>Opens the meridians, Greatly improving Qi Attunement</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Qi" LevelOver="5"/>
+		</Skills>
+		<Properties>
+			<li Name="MaxAge" AddV="50"/>
+		</Properties>
+	</Modifier>	
+
+	<Modifier Name="Rith_QiAt2" Type="Normal">
+		<DisplayName>Meridian Purifying Dan</DisplayName>
+		<Desc>Purifies the meridians, raising Attunement and boosting Max Qi</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Qi" LevelOver="2"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="0.3"/>
+		</Properties>
+	</Modifier>	
+
+	<Modifier Name="Rith_QiAt3" Type="Normal">
+		<DisplayName>Meridian Widening Dan</DisplayName>
+		<Desc>Widens existing meridians, raising Attunement for a small amount</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Qi" LevelOver="1"/>
+		</Skills>
+	</Modifier>	
+
+	<Modifier Name="Rith_EssGather28" Type="Normal">
+		<DisplayName>Devouring Dragon Dan</DisplayName>
+		<Desc>Greatly boosts Essence refinement rate, Increase practice speed, remove hunger and fatigue</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>16800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NutritionToJingYuanK" AddV="0.01"/>
+			<li Name="NutritionToJingYuanK" AddP="0.25"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.3"/>
+			<li Name="NutritionConsumeConstant" AddP="-1"/>
+			<li Name="FatigueConsumeConstant" AddP="-1"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Rith_5ElementEssence" Type="Normal">
+		<DisplayName>Essence of 5 Elements</DisplayName>
+		<Desc>Refined from 5 different elemental spirtual trees, Boosts practice speed for 3 days if consumed</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+		<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.4"/>
+		</Properties>
+	</Modifier>	
+
+	<Modifier Name="Rith_HeavenSeizingEss" Type="Normal">
+		<DisplayName>Heaven Siezing Essence </DisplayName>
+		<Desc>Consume Refined Good fortune from the Immortal Realm for a one time boost to Qi Refinement and Luck </Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,2</BaseFive>
+		<Properties>
+		<li Name="NpcLingMaxValue" AddP="0.50"/>
+		<li Name="NutritionToJingYuanK" AddV="3"/>
+		<li Name="NutritionToJingYuanK" AddP="0.25"/>
+		<li Name="NutritionWaterAutoRecover" AddV="1"/>
+		<li Name="MaxAge" AddP="-0.5"/>
+		<li Name="PotentialOfBasepracticeAddValue" AddV="-2"/>
+		<li Name="AbilityLvAddV" AddV="-30"/>
+		</Properties>
+	</Modifier>	
+
+	<Modifier Name="Rith_ParasolEss" Type="Normal">
+		<DisplayName>Parasol Essence Seed</DisplayName>
+		<Desc>An Essence Seed of very pure Wood element Qi, converts Potential into Qi and Vitality </Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+		<li Name="NpcLingMaxValue" AddP="0.15"/>
+		<li Name="NutritionToJingYuanK" AddV="2"/>
+		<li Name="NutritionToJingYuanK" AddP="0.2"/>
+		<li Name="NutritionWaterAutoRecover" AddV="1"/>
+		<li Name="MaxAge" AddV="250"/>
+		<li Name="PotentialOfBasepracticeAddValue" AddV="-0.5"/>
+		<li Name="AbilityLvAddV" AddV="-30"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="2"/><!-- 护体 -->
+			<li Name="Zhen" LevelOver="2"/>	
+		</Skills>
+	</Modifier>	
+
+	<Modifier Name="Rith_YangEss" Type="Normal">
+		<DisplayName>Yang Flame Essence Seed</DisplayName>
+		<Desc>An Essence Seed of very pure Fire element Qi, Converts potential and metabolism into Base Qi and Social Aspects and  </Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+		<li Name="NpcLingMaxValue" BAddV="250"/>
+		<li Name="NutritionToJingYuanK" AddV="0.01"/>
+		<li Name="NutritionToJingYuanK" AddP="0.5"/>
+		<li Name="NutritionWaterAutoRecover" AddV="-0.5"/>
+		<li Name="PotentialOfBasepracticeAddValue" AddV="-0.5"/>
+		<li Name="MaxAge" AddV="-100"/>
+		<li Name="AbilityLvAddV" AddV="-30"/>
+		</Properties>
+		<Skills>
+			<li Name="Fight" LevelOver="2"/>
+			<li Name="SocialContact" LevelOver="5"/>	
+		</Skills>
+	</Modifier>	
+
+	<Modifier Name="Dan_LingQiShuiYC" Type="Normal">
+		<DisplayName>Reiki Resonance</DisplayName>
+		<Desc>Drinking Reiki water for cultivation practice increases rejuvenation speed and fundamentally increases cultivation speed.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>5400</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.15"/>
+			<li Name="LingAbsorbSpeed" AddP="10"/>
+		</Properties>
+		<Moods>
+			<li>Mood_ZhongLingQiGongNingYC</li>
+		</Moods>
+	</Modifier> 
+
+	<Modifier Name="Rith_LingStone" Type="Normal">
+		<DisplayName>Reiki Resonance</DisplayName>
+		<Desc>Use Spirit Stones to cultivate, promoting the speed of the qi recovery, and fundamentally increasing cultivation speed.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.1"/>
+			<li Name="LingAbsorbSpeed" AddP="5"/>
+		</Properties>
+		<Moods>
+			<li>Mood_LingStone</li>
+		</Moods>
+	</Modifier> 
+
+	<Modifier Name="Dan_ImmortalLingStone" Type="Normal">
+		<DisplayName>Immortal Resonance</DisplayName>
+		<Desc>Temporarily taking leave of your senses you dared to use an Immortal Spirit Stone to cultivate in a lower realm.. and survived!</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="10"/>
+			<li Name="LingAbsorbSpeed" AddP="60"/>
+		</Properties>
+		<Moods>
+			<li>Mood_LingStone</li>
+		</Moods>
+	</Modifier> 
+
+	<Modifier Name="Dan_ImmortalLingCrystal" Type="Normal">
+		<DisplayName>Immortal Resonance</DisplayName>
+		<Desc>Through base ignorance, or a heaven defying deathwish you tried to use an Immortal Crystal to cultivate.. and didnt explode into your constituant atoms... remarkable.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>9000</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="20"/>
+			<li Name="LingAbsorbSpeed" AddP="120"/>
+		</Properties>
+		<Moods>
+			<li>Mood_LingStone1</li>
+		</Moods>
+	</Modifier> 
+	<Modifier Name="Dan_TribulationDelay" Type="Normal">
+		<DisplayName>Delay heavenly tribulation for 1 year.</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NeckCountdownAddV" AddV="67200"/>
+		</Properties>
+	</Modifier> 
+
+
+
+
+
+
+</List></ModifierDefs>
